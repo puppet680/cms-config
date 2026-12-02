@@ -1,5 +1,5 @@
 # Mihomo (Clash) Rule-Provider
-# 自动更新时间: 2026-12-01 06:21:03
+# 自动更新时间: 2026-12-02 13:25:48
 payload:
   - DOMAIN-REGEX,^.*apilsbzy\d+\..*$
   - DOMAIN-REGEX,^.*cdnlz\d+\..*$
@@ -25,9 +25,7 @@ payload:
   - DOMAIN-REGEX,^.*ukuapi\d+\..*$
   - DOMAIN-REGEX,^.*ukubf\d+\..*$
   - DOMAIN-REGEX,^.*video\d+\..*$
-  - DOMAIN-REGEX,^.*vod\d+\..*$
   - DOMAIN-REGEX,^.*voddadaizi\d+\..*$
-  - DOMAIN-REGEX,^.*xbv\d+\..*$
   - DOMAIN-REGEX,^.*xingba\d+\..*$
   - DOMAIN-REGEX,^.*xjzym\d+\..*$
   - DOMAIN-SUFFIX,155api.com
@@ -35,7 +33,6 @@ payload:
   - DOMAIN-SUFFIX,360zyzz.com
   - DOMAIN-SUFFIX,3sybf.com
   - DOMAIN-SUFFIX,91md.me
-  - DOMAIN-SUFFIX,97img.com
   - DOMAIN-SUFFIX,aosikazy.com
   - DOMAIN-SUFFIX,apibdzy.com
   - DOMAIN-SUFFIX,apidanaizi.com
@@ -47,6 +44,7 @@ payload:
   - DOMAIN-SUFFIX,bfllvip.com
   - DOMAIN-SUFFIX,bfvvs.com
   - DOMAIN-SUFFIX,bfzyapi.com
+  - DOMAIN-SUFFIX,cdn2020.com
   - DOMAIN-SUFFIX,dadiapi.com
   - DOMAIN-SUFFIX,ddapi.cc
   - DOMAIN-SUFFIX,douapi.cc

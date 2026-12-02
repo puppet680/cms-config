@@ -293,8 +293,8 @@
     "retry": 0,
     "adContext": "有跑马灯/百度云风格/广告中等",
     "isOfficial": false,
-    "isEnabled": true,
-    "searchable": true
+    "isEnabled": false,
+    "searchable": false
   },
   {
     "id": "lovedan_net",
