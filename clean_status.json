@@ -337,8 +337,8 @@
     "retry": 0,
     "adContext": "有广告/秒拖/高清热播",
     "isOfficial": false,
-    "isEnabled": true,
-    "searchable": true
+    "isEnabled": false,
+    "searchable": false
   },
   {
     "id": "suonizy_net",

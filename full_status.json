@@ -337,8 +337,8 @@
     "retry": 0,
     "adContext": "有广告/秒拖/高清热播",
     "isOfficial": false,
-    "isEnabled": true,
-    "searchable": true
+    "isEnabled": false,
+    "searchable": false
   },
   {
     "id": "suonizy_net",
@@ -425,8 +425,8 @@
     "retry": 0,
     "adContext": "成人内容",
     "isOfficial": false,
-    "isEnabled": true,
-    "searchable": true
+    "isEnabled": false,
+    "searchable": false
   },
   {
     "id": "fhapi9_com",
@@ -447,8 +447,8 @@
     "retry": 0,
     "adContext": "成人内容/杂",
     "isOfficial": false,
-    "isEnabled": true,
-    "searchable": true
+    "isEnabled": false,
+    "searchable": false
   },
   {
     "id": "xiaojizy_live",
@@ -623,8 +623,8 @@
     "retry": 0,
     "adContext": "成人内容/多/广告中等",
     "isOfficial": false,
-    "isEnabled": false,
-    "searchable": false
+    "isEnabled": true,
+    "searchable": true
   },
   {
     "id": "xiangjiaozyw_com",
