@@ -1,5 +1,5 @@
 # Mihomo (Clash) Rule-Provider
-# 自动更新时间: 2026-12-17 20:11:58
+# 自动更新时间: 2026-12-18 20:15:33
 payload:
   - DOMAIN-REGEX,^.*apilsbzy\d+\..*$
   - DOMAIN-REGEX,^.*cdnlz\d+\..*$
@@ -76,7 +76,6 @@ payload:
   - DOMAIN-SUFFIX,lziapi.com
   - DOMAIN-SUFFIX,maotaizy.cc
   - DOMAIN-SUFFIX,maoyanapi.top
-  - DOMAIN-SUFFIX,maoyanplay.top
   - DOMAIN-SUFFIX,mdzyapi.com
   - DOMAIN-SUFFIX,moduapi.cc
   - DOMAIN-SUFFIX,msnii.com
