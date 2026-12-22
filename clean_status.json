@@ -304,8 +304,8 @@
     "retry": 0,
     "adContext": "无广告/偏小众/更新慢",
     "isOfficial": false,
-    "isEnabled": true,
-    "searchable": true
+    "isEnabled": false,
+    "searchable": false
   },
   {
     "id": "lzizy_net",
@@ -326,8 +326,8 @@
     "retry": 0,
     "adContext": "有跑马灯/备用源/广告多",
     "isOfficial": false,
-    "isEnabled": false,
-    "searchable": false
+    "isEnabled": true,
+    "searchable": true
   },
   {
     "id": "yayazy_com",
