@@ -1,5 +1,5 @@
 # Mihomo (Clash) Rule-Provider
-# 自动更新时间: 2026-12-31 21:40:02
+# 自动更新时间: 2027-01-01 21:54:29
 payload:
   - DOMAIN-REGEX,^.*apilsbzy\d+\..*$
   - DOMAIN-REGEX,^.*cdnlz\d+\..*$
@@ -10,7 +10,6 @@ payload:
   - DOMAIN-REGEX,^.*fhapi\d+\..*$
   - DOMAIN-REGEX,^.*hongniuzy\d+\..*$
   - DOMAIN-REGEX,^.*hsm\d+\..*$
-  - DOMAIN-REGEX,^.*jpxm\d+\..*$
   - DOMAIN-REGEX,^.*lbapi\d+\..*$
   - DOMAIN-REGEX,^.*lbbf\d+\..*$
   - DOMAIN-REGEX,^.*lsbbf\d+\..*$
@@ -19,8 +18,8 @@ payload:
   - DOMAIN-REGEX,^.*play-cdn\d+\..*$
   - DOMAIN-REGEX,^.*ryplay\d+\..*$
   - DOMAIN-REGEX,^.*sl\d+\..*$
-  - DOMAIN-REGEX,^.*thm\d+\..*$
   - DOMAIN-REGEX,^.*thzy\d+\..*$
+  - DOMAIN-REGEX,^.*tjm\d+\..*$
   - DOMAIN-REGEX,^.*ukuapi\d+\..*$
   - DOMAIN-REGEX,^.*ukubf\d+\..*$
   - DOMAIN-REGEX,^.*video\d+\..*$
@@ -76,6 +75,7 @@ payload:
   - DOMAIN-SUFFIX,lziapi.com
   - DOMAIN-SUFFIX,maotaizy.cc
   - DOMAIN-SUFFIX,maoyanapi.top
+  - DOMAIN-SUFFIX,maoyanplay.top
   - DOMAIN-SUFFIX,mdzyapi.com
   - DOMAIN-SUFFIX,moduapi.cc
   - DOMAIN-SUFFIX,msnii.com

@@ -1,6 +1,6 @@
 # 🛰️ API 实时监控中心 & 规则订阅
 
-更新时间：`2026-12-31 21:40:02` (基于状态码 200 活跃预检)
+更新时间：`2027-01-01 21:54:29` (基于状态码 200 活跃预检)
 
 ### ⚡ 常规过滤线路明细
 | 状态 | 资源名称 | 地址 API | 搜索功能 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |
@@ -11,7 +11,7 @@
 | ✅ 有效 | 茅台 | `https://caiji.maotaizy.cc/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
 | ✅ 有效 | iKun | `https://ikunzyapi.com/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
 | ✅ 有效 | 电影天堂 | `http://caiji.dyttzyapi.com/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
-| ❌ 失效 | 猫眼 | `https://api.maoyanapi.top/api.php/provide/vod` | ❌ | 0 | 1 | **0.0%** | ❌ |
+| ✅ 有效 | 猫眼 | `https://api.maoyanapi.top/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
 | ✅ 有效 | 量子 | `https://cj.lzcaiji.com/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
 | ✅ 有效 | 360 | `https://360zyzz.com/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
 | ✅ 有效 | 极速 | `https://jszyapi.com/api.php/provide/vod` | ✅ | 1 | 0 | **100.0%** | ✅ |
